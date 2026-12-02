@@ -72,8 +72,12 @@
 
 ### Python uv
 
+- `uv python list` - To list all installed python versions using uv
 - `uv python install 3.12` - To install python version 3.12 using uv
 - `uv python uninstall 3.12` - To uninstall python version 3.12
+- `uv python pin 3.12 --global` - To pin python version 3.12 globally
+- `uv run ${script}` - To run a script using uv
+- `uv run python --version` - To check the python version using uv
 - `uv init` - Initializes uv in the current directory
 - `uv venv` - Creates a virtual environment using python version 3.12
 - `uv add ${pkg}` - Installs to .venv and updates pyproject.toml + uv.lock
