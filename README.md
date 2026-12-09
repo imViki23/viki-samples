@@ -1,4 +1,9 @@
 - [Hardware](./docs/HARDWARE.md)
+- Math
+  - [Mean, Median, and Standard Deviation](./docs/math/statistical_metrics.md)
+  - [Differentiation](./docs/math/differentiation.md)
+    - [Differentiation Cheatsheet](./docs/math/differentiation_cheatsheet.md)
+    - [Product Rule](./docs/math/differentiation_product_rule.md)
 - Programming
   - [Software Principles](./docs/programming/SOFTWARE.md)
   - [Cheatsheet](./docs/programming/CHEATSHEET.md)
