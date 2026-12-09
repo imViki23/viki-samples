@@ -1,13 +1,13 @@
-/bin
-*.out
-
-*scratchpad*
-
+bin
+out
+build
+dist
+scratchpad
 __pycache__
-
+.idea
 .vscode
-
 .venv
 venv
 
+*.out
 *.keras
