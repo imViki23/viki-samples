@@ -1,3 +1,4 @@
+- [Hardware](./docs/HARDWARE.md)
 - Programming
   - [Software Principles](./docs/programming/SOFTWARE.md)
   - [Cheatsheet](./docs/programming/CHEATSHEET.md)
